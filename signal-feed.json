@@ -1,7 +1,37 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-08T16:49:14Z",
+  "generatedAt": "2026-12-09T19:01:55Z",
   "items": [
+    {
+      "id": "autism-spectrum-news-a81c26b115475107",
+      "type": "Research",
+      "date": "2026-12-09",
+      "title": "When the Schedule Changes: What AI Should, and Should Not, Do for ABA Scheduling",
+      "text": "AI scheduling tools can help ABA practices prevent claim denials and lost sessions – but human approval must remain central to every scheduling decision. The post When the Schedule Changes: What AI Should, and Should Not, Do for ABA Scheduling appeared first on Autism Spectrum News .",
+      "source": "Autism Spectrum News",
+      "sourceUrl": "https://autismspectrumnews.org/when-the-schedule-changes-what-ai-should-and-should-not-do-for-aba-scheduling",
+      "note": "Automatically collected from an approved HTTPS publisher feed; screened for freshness, duplicates, and clearly unsafe actionable claims."
+    },
+    {
+      "id": "autisable-f98d0d1866b18c3e",
+      "type": "Community",
+      "date": "2026-12-09",
+      "title": "Wisdom from Grandma",
+      "text": "Enjoying the quiet early morning hours, that time before the house awakens, sipping coffee. It’s “My time”, the hour I",
+      "source": "Autisable",
+      "sourceUrl": "https://autisable.com/blog/wisdom-from-grandma-autism-parenting-magazine",
+      "note": "Automatically collected from an approved HTTPS publisher feed; screened for freshness, duplicates, and clearly unsafe actionable claims."
+    },
+    {
+      "id": "autisable-69eca6ec75ce0099",
+      "type": "Community",
+      "date": "2026-12-09",
+      "title": "Unstructured Time Is the Hardest Part of the School Day",
+      "text": "Recess and lunch are the two least-structured hours of an autistic student's day — and where inclusion most often quietly fails. What the research says, and what a little structure buys.",
+      "source": "Autisable",
+      "sourceUrl": "https://autisable.com/blog/unstructured-time-is-the-hardest-part-of-the-school-day-ms7rjjpz",
+      "note": "Automatically collected from an approved HTTPS publisher feed; screened for freshness, duplicates, and clearly unsafe actionable claims."
+    },
     {
       "id": "autisable-f7023933835c82c8",
       "type": "Community",
@@ -10,6 +40,16 @@
       "text": "Kerry Magro's short, plainspoken first book is the one to hand a family that just got a diagnosis and is overwhelmed by everything else on the shelf.",
       "source": "Autisable",
       "sourceUrl": "https://autisable.com/blog/defining-autism-from-the-heart-book-review",
+      "note": "Automatically collected from an approved HTTPS publisher feed; screened for freshness, duplicates, and clearly unsafe actionable claims."
+    },
+    {
+      "id": "autisable-395d594e7baa0292",
+      "type": "Community",
+      "date": "2026-12-08",
+      "title": "‘No Clean-up Crew’: Causes and Costs of Autistic Burnout",
+      "text": "Most are familiar with the concept of work burnout, symptoms of which include depression, an inability to concentrate, and loss",
+      "source": "Autisable",
+      "sourceUrl": "https://autisable.com/blog/no-clean-up-crew-causes-and-costs-of-autistic-burnout",
       "note": "Automatically collected from an approved HTTPS publisher feed; screened for freshness, duplicates, and clearly unsafe actionable claims."
     },
     {
@@ -60,36 +100,6 @@
       "text": "Meghan Ashburn and Jules Edwards started as opponents in the autism-parent vs. autistic-adult divide. Their book is the bridge they built instead.",
       "source": "Autisable",
       "sourceUrl": "https://autisable.com/blog/i-will-die-on-this-hill-book-review",
-      "note": "Automatically collected from an approved HTTPS publisher feed; screened for freshness, duplicates, and clearly unsafe actionable claims."
-    },
-    {
-      "id": "autisable-c81ec7d3b853a435",
-      "type": "Community",
-      "date": "2026-12-05",
-      "title": "Coaching and Therapy: How to decide what is right for your student",
-      "text": "In the world of autism, one of the best things you can do for your student is to build their",
-      "source": "Autisable",
-      "sourceUrl": "https://autisable.com/blog/coaching-and-therapy-how-to-decide-what-is-right-for-your-student",
-      "note": "Automatically collected from an approved HTTPS publisher feed; screened for freshness, duplicates, and clearly unsafe actionable claims."
-    },
-    {
-      "id": "autisable-a44eb680f447ef85",
-      "type": "Community",
-      "date": "2026-12-05",
-      "title": "Sensory Friendly Santa: Planning a Calmer Visit",
-      "text": "A sensory friendly Santa visit means quiet hours, dim lights and a set time slot. How to find one, prepare your child, and let them choose how close to get.",
-      "source": "Autisable",
-      "sourceUrl": "https://autisable.com/blog/sensory-friendly-santa-planning-a-calmer-visit-mvhz6vhg",
-      "note": "Automatically collected from an approved HTTPS publisher feed; screened for freshness, duplicates, and clearly unsafe actionable claims."
-    },
-    {
-      "id": "autisable-287a936d00ccdf28",
-      "type": "Community",
-      "date": "2026-12-04",
-      "title": "Blog #145: How to Handle Holiday Meltdowns",
-      "text": "Take a look at this picture of Flurry Heart, Twilight Sparkle’s niece from “My Little Pony: Friendship is Magic.” What",
-      "source": "Autisable",
-      "sourceUrl": "https://autisable.com/blog/blog-145-how-to-handle-holiday-meltdowns",
       "note": "Automatically collected from an approved HTTPS publisher feed; screened for freshness, duplicates, and clearly unsafe actionable claims."
     },
     {
@@ -160,16 +170,6 @@
       "text": "Explore how sensory-friendly school design helps students with autism access more inclusive learning environments. The post Exclusion by Design: When Classroom Architecture Is the Barrier to Learning appeared first on Autism Spectrum News .",
       "source": "Autism Spectrum News",
       "sourceUrl": "https://autismspectrumnews.org/exclusion-by-design-when-classroom-architecture-is-the-barrier-to-learning",
-      "note": "Automatically collected from an approved HTTPS publisher feed; screened for freshness, duplicates, and clearly unsafe actionable claims."
-    },
-    {
-      "id": "autism-spectrum-news-dfa812a0bc8731a4",
-      "type": "Research",
-      "date": "2026-11-18",
-      "title": "Rethinking Innovation: A New Model for Autistic Adults",
-      "text": "Spectrum Fusion's integrated model employs autistic adults in real professional roles while removing financial barriers to community belonging. The post Rethinking Innovation: A New Model for Autistic Adults appeared first on Autism Spectrum News .",
-      "source": "Autism Spectrum News",
-      "sourceUrl": "https://autismspectrumnews.org/rethinking-innovation-a-new-model-for-autistic-adults",
       "note": "Automatically collected from an approved HTTPS publisher feed; screened for freshness, duplicates, and clearly unsafe actionable claims."
     },
     {
