@@ -1,7 +1,27 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T10:53:38Z",
+  "generatedAt": "2026-12-21T13:07:19Z",
   "items": [
+    {
+      "id": "autisable-efde0f29662a959a",
+      "type": "Community",
+      "date": "2026-12-20",
+      "title": "The 5 Needs in Life: Still Going and Growing",
+      "text": "“Do you remember the story about the Little Red Hen?” “Yes, I do.” “That story is why I want to",
+      "source": "Autisable",
+      "sourceUrl": "https://autisable.com/blog/the-5-needs-in-life-still-going-and-growing",
+      "note": "Automatically collected from an approved HTTPS publisher feed; screened for freshness, duplicates, and clearly unsafe actionable claims."
+    },
+    {
+      "id": "autisable-4dd96fade74361f2",
+      "type": "Community",
+      "date": "2026-12-20",
+      "title": "Building Family Support Systems",
+      "text": "Here are tips for finding support through community and extended family. When raising a child or caring for an adult with autism, it’s easy to feel isolated, like you’re carrying the weight of the world alone. Yet, something powerful happens when...",
+      "source": "Autisable",
+      "sourceUrl": "https://autisable.com/blog/building-family-support-systems-mph2l0t5",
+      "note": "Automatically collected from an approved HTTPS publisher feed; screened for freshness, duplicates, and clearly unsafe actionable claims."
+    },
     {
       "id": "autisable-de54b1007f268cab",
       "type": "Community",
@@ -83,23 +103,73 @@
       "note": "Automatically collected from an approved HTTPS publisher feed; screened for freshness, duplicates, and clearly unsafe actionable claims."
     },
     {
-      "id": "autisable-981b5e6e98835324",
-      "type": "Community",
-      "date": "2026-12-16",
-      "title": "Autism and Falling in Love: The Book Kerry Magro Is Now Getting Paid by Netflix to Live Out",
-      "text": "Kerry Magro wrote about his own dating life on the spectrum at 26. Today he's an autism consultant on Netflix's Love on the Spectrum U.S.",
-      "source": "Autisable",
-      "sourceUrl": "https://autisable.com/blog/autism-and-falling-in-love-book-review",
+      "id": "autism-spectrum-news-f843f6a698f2205e",
+      "type": "Research",
+      "date": "2026-12-13",
+      "title": "It’s Not About the Socks: An Autistic Parent on Letting Go of Expectations",
+      "text": "An autistic parent reflects on sensory overload, letting go of expectations, and what a pair of cheap socks taught her about her child and herself. The post It’s Not About the Socks: An Autistic Parent on Letting Go of Expectations appeared first on Autism Spectrum News .",
+      "source": "Autism Spectrum News",
+      "sourceUrl": "https://autismspectrumnews.org/its-not-about-the-socks-an-autistic-parent-on-letting-go-of-expectations",
       "note": "Automatically collected from an approved HTTPS publisher feed; screened for freshness, duplicates, and clearly unsafe actionable claims."
     },
     {
-      "id": "autisable-0166442f3ee39d84",
-      "type": "Community",
-      "date": "2026-12-16",
-      "title": "Nonverbal vs Nonspeaking: Are You Using the Right Term?",
-      "text": "As Maya Angelou famously said, “People will forget what you said, people will forget what you did, but people will",
-      "source": "Autisable",
-      "sourceUrl": "https://autisable.com/blog/nonverbal-vs-nonspeaking-are-you-using-the-right-term",
+      "id": "autism-spectrum-news-b34181236922b115",
+      "type": "Research",
+      "date": "2026-12-13",
+      "title": "The Adolescent Brain: Autism, Puberty and the Changing Meaning of Progress",
+      "text": "A father reflects on navigating puberty with his autistic son and how adolescence reshapes the meaning of progress, connection, and growth. The post The Adolescent Brain: Autism, Puberty and the Changing Meaning of Progress appeared first on Autism Spectrum News .",
+      "source": "Autism Spectrum News",
+      "sourceUrl": "https://autismspectrumnews.org/the-adolescent-brain-autism-puberty-and-the-changing-meaning-of-progress",
+      "note": "Automatically collected from an approved HTTPS publisher feed; screened for freshness, duplicates, and clearly unsafe actionable claims."
+    },
+    {
+      "id": "autism-spectrum-news-b1c95eaa14579750",
+      "type": "Research",
+      "date": "2026-12-12",
+      "title": "Autistic Lived Experience: Forgiving a Childhood Bully",
+      "text": "An autistic advocate reflects on forgiving the bully who knocked him down in 5th grade and how empathy helped him let go of years of hatred. The post Autistic Lived Experience: Forgiving a Childhood Bully appeared first on Autism Spectrum News .",
+      "source": "Autism Spectrum News",
+      "sourceUrl": "https://autismspectrumnews.org/autistic-lived-experience-forgiving-a-childhood-bully",
+      "note": "Automatically collected from an approved HTTPS publisher feed; screened for freshness, duplicates, and clearly unsafe actionable claims."
+    },
+    {
+      "id": "autism-spectrum-news-a3283d2597af38ba",
+      "type": "Research",
+      "date": "2026-12-12",
+      "title": "Built Together: Autistic Musicians on Making an Album",
+      "text": "Autistic musicians Jake Velazquez, Sky, and Diego Vargas helped create STARS of the Spectrum Vol. 3 – an album proving autism brings fresh energy to music. The post Built Together: Autistic Musicians on Making an Album appeared first on Autism Spectrum News .",
+      "source": "Autism Spectrum News",
+      "sourceUrl": "https://autismspectrumnews.org/built-together-autistic-musicians-on-making-an-album",
+      "note": "Automatically collected from an approved HTTPS publisher feed; screened for freshness, duplicates, and clearly unsafe actionable claims."
+    },
+    {
+      "id": "autism-spectrum-news-1c84a7c6c821e90b",
+      "type": "Research",
+      "date": "2026-12-12",
+      "title": "A Screening Is Not a Diagnosis — And the Difference Can Cost a Child Months",
+      "text": "A developmental screening is not a diagnosis – and confusing the two can cost autistic children months of support during the years it matters most. The post A Screening Is Not a Diagnosis — And the Difference Can Cost a Child Months appeared first on Autism Spectrum News .",
+      "source": "Autism Spectrum News",
+      "sourceUrl": "https://autismspectrumnews.org/a-screening-is-not-a-diagnosis-and-the-difference-can-cost-a-child-months",
+      "note": "Automatically collected from an approved HTTPS publisher feed; screened for freshness, duplicates, and clearly unsafe actionable claims."
+    },
+    {
+      "id": "autism-spectrum-news-a81c26b115475107",
+      "type": "Research",
+      "date": "2026-12-09",
+      "title": "When the Schedule Changes: What AI Should, and Should Not, Do for ABA Scheduling",
+      "text": "AI scheduling tools can help ABA practices prevent claim denials and lost sessions – but human approval must remain central to every scheduling decision. The post When the Schedule Changes: What AI Should, and Should Not, Do for ABA Scheduling appeared first on Autism Spectrum News .",
+      "source": "Autism Spectrum News",
+      "sourceUrl": "https://autismspectrumnews.org/when-the-schedule-changes-what-ai-should-and-should-not-do-for-aba-scheduling",
+      "note": "Automatically collected from an approved HTTPS publisher feed; screened for freshness, duplicates, and clearly unsafe actionable claims."
+    },
+    {
+      "id": "autism-spectrum-news-a528be1b3d6dcb7a",
+      "type": "Research",
+      "date": "2026-12-07",
+      "title": "Beneath the Surface: From a Lifetime of Being Misunderstood to International Award-Winning Film",
+      "text": "Discover how an autistic artist transformed his lived experiences into an award-winning animated film using AI and Picsart. The post Beneath the Surface: From a Lifetime of Being Misunderstood to International Award-Winning Film appeared first on Autism Spectrum News .",
+      "source": "Autism Spectrum News",
+      "sourceUrl": "https://autismspectrumnews.org/beneath-the-surface-from-a-lifetime-of-being-misunderstood-to-international-award-winning-film",
       "note": "Automatically collected from an approved HTTPS publisher feed; screened for freshness, duplicates, and clearly unsafe actionable claims."
     },
     {
@@ -110,6 +180,16 @@
       "text": "Dear friend, As we start looking toward the end of the year and toward what comes next, we’re still hard at work planning and preparing. Read on to see what we’ve been up to and what advocacy opportunities we have coming up! On November 13th, ASAN celebrated our 20th anniversary. We commemorated the event at...",
       "source": "Autistic Self Advocacy Network",
       "sourceUrl": "https://autisticadvocacy.org/2026/11/asan-november-26-update/?utm_source=rss&utm_medium=rss&utm_campaign=asan-november-26-update",
+      "note": "Automatically collected from an approved HTTPS publisher feed; screened for freshness, duplicates, and clearly unsafe actionable claims."
+    },
+    {
+      "id": "autism-spectrum-news-4d2c0521173579a2",
+      "type": "Research",
+      "date": "2026-11-27",
+      "title": "The Accidental Mentor to an Autistic Teen: How Mentors Can Help Autistic Teenagers Build Confidence and Discover Their Strengths",
+      "text": "Mentoring an autistic teen through swimming led to unexpected lessons in trust, confidence, and seeing the world through someone else's eyes. The post The Accidental Mentor to an Autistic Teen: How Mentors Can Help Autistic Teenagers Build Confidence and Discover Their Strengths appeared first on Autism Spectrum News .",
+      "source": "Autism Spectrum News",
+      "sourceUrl": "https://autismspectrumnews.org/the-accidental-mentor-to-an-autistic-teen-how-mentors-can-help-autistic-teenagers-build-confidence-and-discover-their-strengths",
       "note": "Automatically collected from an approved HTTPS publisher feed; screened for freshness, duplicates, and clearly unsafe actionable claims."
     }
   ]
